@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
-  <title id="t">Ashwani Jha — Senior Software Engineer</title>
-  <desc id="d">Ashwani Jha, Senior Software Engineer building AI agents and distributed systems. Dubai, UAE. Property Finder; previously Amazon (AWS, Amazon Pay, Just Walk Out). Building at scale since 2019, led AI coding-agent adoption at Property Finder, cut time to root cause from 3 days to 1 hour with an AI agent. AI suggestions rejected: many.</desc>
+  <title id="t">Ashwani Jha — Senior AI Engineer</title>
+  <desc id="d">Ashwani Jha, Senior AI Engineer — production LLM agents, RAG and evals. Dubai, UAE. Property Finder; previously Amazon (AWS, Amazon Pay, Just Walk Out). AWS Certified Solutions Architect. 7+ years building at scale since 2019, 6M+ listings migrated at Property Finder, cut time to root cause from 3 days to 1 hour with an AI agent. AI suggestions rejected: many.</desc>
   <defs>
     <radialGradient id="g1" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#7c6af7" stop-opacity=".55"/>
@@ -43,16 +43,16 @@
   <!-- identity -->
   <text x="48" y="64" class="mono" font-size="13" letter-spacing="3" fill="#b4a7ff">DUBAI, UAE · SINCE 2019</text>
   <text x="46" y="122" class="sans" font-size="54" font-weight="800" fill="#f0f6fc" letter-spacing="-1">Ashwani Jha</text>
-  <text x="48" y="158" class="sans" font-size="21" fill="#e6edf3">Senior Software Engineer — <tspan fill="#b4a7ff" font-weight="600">AI agents</tspan> &amp; distributed systems</text>
+  <text x="48" y="158" class="sans" font-size="21" fill="#e6edf3">Senior AI Engineer — <tspan fill="#b4a7ff" font-weight="600">LLM agents</tspan>, RAG &amp; evals</text>
   <text x="48" y="186" class="sans" font-size="15" fill="#8b949e">Property Finder · previously Amazon (AWS · Amazon Pay · Just Walk Out)</text>
 
   <!-- stats -->
   <g class="sans">
     <line x1="48" y1="214" x2="620" y2="214" stroke="#30363d"/>
-    <text x="48" y="252" font-size="28" font-weight="700" fill="#f0f6fc">7 yrs</text>
-    <text x="48" y="274" font-size="13" fill="#8b949e">building systems at scale</text>
-    <text x="250" y="252" font-size="28" font-weight="700" fill="#b4a7ff">AI agents</text>
-    <text x="250" y="274" font-size="13" fill="#8b949e">led adoption at Property Finder</text>
+    <text x="48" y="252" font-size="28" font-weight="700" fill="#f0f6fc">7+ yrs</text>
+    <text x="48" y="274" font-size="13" fill="#8b949e">production systems</text>
+    <text x="250" y="252" font-size="28" font-weight="700" fill="#b4a7ff">6M+</text>
+    <text x="250" y="274" font-size="13" fill="#8b949e">listings migrated, Property Finder</text>
     <text x="470" y="252" font-size="28" font-weight="700" fill="#d97757">3d → 1h</text>
     <text x="470" y="274" font-size="13" fill="#8b949e">root-cause time, via an AI agent</text>
   </g>
